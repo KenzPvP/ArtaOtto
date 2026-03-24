@@ -18,22 +18,51 @@
             <div class="flex justify-between items-center h-20">
                 <!-- Logo -->
                 <div class="flex-shrink-0 flex items-center">
-                    <a href="{{ route('home') }}" class="text-2xl font-bold text-indigo-600 tracking-tighter italic uppercase">ArtaOtto</a>
+                    <a href="{{ route('home') }}">
+                        <img src="{{ asset('images/LogoArtaWarna.png') }}" alt="Logo" class="h-40">
+                    </a>
                 </div>
 
                 <!-- Menu Tengah (Desktop) -->
                 <div class="hidden md:flex space-x-8 items-center">
                     <a href="{{ route('home') }}" class="text-gray-600 hover:text-indigo-600 font-medium transition-colors">Home</a>
                     <a href="{{ route('pages.about') }}" class="text-gray-600 hover:text-indigo-600 font-medium transition-colors">About</a>
-                    <a href="{{ route('products.index') }}" class="text-gray-600 hover:text-indigo-600 font-medium transition-colors">Product</a>
-                    <a href="{{ route('pages.customer_service') }}" class="text-gray-600 hover:text-indigo-600 font-medium transition-colors">Customer Service</a>
+                        <!-- Product Dropdown (TANPA UBAH DESAIN) -->
+                        <div class="relative group">
+                            <a href="{{ route('products.index') }}" 
+                            class="text-gray-600 hover:text-indigo-600 font-medium transition-colors">
+                            Product
+                            </a>
+
+                            <!-- Dropdown -->
+                            <div class="absolute left-0 mt-2 w-48 bg-white rounded-md shadow-md 
+                                        opacity-0 invisible group-hover:opacity-100 group-hover:visible 
+                                        transition-all duration-200 z-50">
+
+                                @forelse($brands as $brand)
+                                    <a href="{{ route('brands.public.show', $brand->id) }}" 
+                                    class="block px-4 py-2 text-gray-600 hover:text-indigo-600 hover:bg-gray-50">
+                                    {{ $brand->name }}
+                                    </a>
+                                @empty
+                                    <span class="block px-4 py-2 text-gray-400">No brand</span>
+                                @endforelse
+
+                                <a href="{{ route('products.index') }}" 
+                                class="block px-4 py-2 text-gray-600 hover:text-indigo-600 hover:bg-gray-50">
+                                All Product
+                                </a>
+                            </div>
+                        </div>
+
+                        <a href="{{ route('pages.customer_service') }}" class="text-gray-600 hover:text-indigo-600 font-medium transition-colors">Contact us</a>
                 </div>
 
                 <!-- Right Side (Contact Us) -->
                 <div class="hidden md:block">
-                    <a href="#contact" 
-                       class="bg-indigo-600 text-white px-6 py-2.5 rounded-full font-bold hover:bg-indigo-700 transition-all shadow-md active:scale-95">
-                       Contact Us
+                    <a href="{{ route('pages.customer_service') }}" 
+                    class="bg-indigo-600 text-white px-6 py-2.5 rounded-full font-bold hover:bg-indigo-700 transition-all shadow-md active:scale-95">
+                    Contact Us
                     </a>
                 </div>
 

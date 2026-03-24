@@ -29,9 +29,9 @@
 
                 <!-- Kanan: Orange Circle Decor -->
                 <div class="hidden lg:flex justify-end pr-0">
-                    <div class="w-96 h-96 bg-orange-500 rounded-full flex items-center justify-center translate-x-32 shadow-2xl relative">
+                    <div class="w-96 h-96 bg-white rounded-full flex items-center justify-center translate-x-32 shadow-2xl relative">
                         <!-- Abstract Logo Placeholder -->
-                        <span class="text-6xl font-black text-white italic tracking-tighter -translate-x-12">ArtaOtto</span>
+                        <img src="{{ asset('images/LogoArtaWarna.png') }}" alt="Logo">
                     </div>
                 </div>
             </div>

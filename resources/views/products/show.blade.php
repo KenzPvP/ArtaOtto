@@ -80,9 +80,9 @@
     @endif
 
     <!-- Description -->
-    <div class="max-w-4xl mx-auto bg-gray-50 rounded-3xl p-10 lg:p-16 border border-gray-100">
-        <h3 class="text-3xl font-bold text-gray-900 mb-6">Product Description</h3>
-        <div class="prose prose-indigo max-w-none text-gray-600 leading-loose">
+    <div class="max-w-4xl mx-auto bg-orange-500 rounded-3xl p-10 lg:p-16 border border-gray-100">
+        <h3 class="text-3xl font-bold text-white mb-6">Product Description</h3>
+        <div class="prose prose-indigo max-w-none text-gray-100 leading-loose">
             {!! nl2br(e($product->description ?? 'Deskripsi detail produk akan segera diperbarui.')) !!}
         </div>
     </div>

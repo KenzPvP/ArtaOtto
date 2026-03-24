@@ -2,22 +2,30 @@
 
 @section('content')
     <!-- 1. Hero Section (Fitur 3) -->
-    <section class="relative bg-white pt-10 pb-20 lg:pt-20 lg:pb-32 overflow-hidden">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- 1. Hero Section (FULL SCREEN) -->
+    <section class="min-h-screen bg-white flex items-center overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-                <!-- Kiri: Text Content -->
+                
+                <!-- Kiri: Text -->
                 <div class="z-10 text-center lg:text-left">
-                    <h1 class="text-5xl lg:text-7xl font-extrabold text-gray-900 leading-none mb-6 tracking-tighter">
-                        Welcome to <span class="text-indigo-600">ArtaOtto</span>
+                    <h1 class="text-5xl lg:text-7xl font-extrabold text-[#262A6A] leading-tight mb-6 tracking-tighter">
+                        Welcome to <span class="text-[#F47C21]">ArtaOtto</span>
                     </h1>
+
                     <p class="text-xl text-gray-600 mb-10 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
-                        Kami adalah mitra strategis Anda dalam menyediakan peralatan kedokteran gigi tercanggih. Dengan fokus pada kualitas dan inovasi, kami memastikan setiap klinik memiliki instrumen terbaik untuk pelayanan pasien yang maksimal.
+                        Kami adalah mitra strategis Anda dalam menyediakan peralatan kedokteran gigi tercanggih. 
+                        Dengan fokus pada kualitas dan inovasi, kami memastikan setiap klinik memiliki instrumen terbaik.
                     </p>
+
                     <div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-4">
-                        <a href="{{ route('products.index') }}" class="bg-indigo-600 text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-indigo-700 transition-all shadow-xl hover:-translate-y-1">
+                        <a href="{{ route('products.index') }}" 
+                        class="bg-indigo-600 text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-indigo-700 transition-all shadow-xl hover:-translate-y-1">
                             Explore Products
                         </a>
-                        <a href="#contact" class="bg-gray-100 text-gray-900 px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-200 transition-all">
+
+                        <a href="#contact" 
+                        class="bg-gray-100 text-gray-900 px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-200 transition-all">
                             Contact Us
                         </a>
                     </div>
@@ -26,16 +34,18 @@
                 <!-- Kanan: Logo -->
                 <div class="flex justify-center lg:justify-end relative">
                     <div class="absolute -inset-10 bg-indigo-50 rounded-full blur-3xl opacity-60"></div>
+
                     <div class="relative bg-white p-12 rounded-[3rem] shadow-2xl border border-gray-100 flex items-center justify-center aspect-square w-full max-w-md">
-                        <span class="text-6xl font-black text-indigo-600 tracking-tighter italic">ArtaOtto</span>
+                        <img src="{{ asset('images/LogoArtaWarna.png') }}" alt="Logo">
                     </div>
                 </div>
+
             </div>
         </div>
     </section>
 
     <!-- 2. Company Introduction (Fitur 4) -->
-    <section class="relative py-24 bg-gray-50 overflow-hidden">
+    <section class="relative py-24 bg-orange-500 overflow-hidden">
         <!-- Background Decor (Simulating medical theme) -->
         <div class="absolute inset-0 opacity-10 pointer-events-none">
             <svg class="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
@@ -46,8 +56,8 @@
 
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
             <div class="text-center mb-16">
-                <h2 class="text-4xl font-black text-gray-900 uppercase tracking-tighter mb-4">Why Choose Us?</h2>
-                <div class="h-1.5 w-24 bg-indigo-600 mx-auto rounded-full"></div>
+                <h2 class="text-4xl font-black text-white uppercase tracking-tighter mb-4">Kenapa pilih kami?</h2>
+                <div class="h-1.5 w-24 bg-white mx-auto rounded-full"></div>
             </div>
 
             <!-- Floating Feature Cards (2x2 Grid) -->

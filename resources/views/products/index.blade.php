@@ -8,20 +8,6 @@
         <h1 class="text-5xl font-black text-gray-900 mb-4 uppercase tracking-tighter">Line Up Product</h1>
         <p class="text-gray-500 text-lg">Temukan solusi dental terbaik dari mitra brand terpercaya kami.</p>
         
-        <!-- Fitur 9: Search UI (Baru ditambahkan kembali) -->
-        <div class="mt-8 max-w-2xl mx-auto">
-            <form action="{{ route('products.index') }}" method="GET" class="relative group">
-                <input type="text" name="search" value="{{ request('search') }}" 
-                       placeholder="Cari produk (contoh: Invisalign, Kursi Dental)..." 
-                       class="w-full bg-white border-2 border-gray-100 p-5 pl-14 rounded-2xl shadow-sm focus:border-indigo-600 focus:ring-4 focus:ring-indigo-50 outline-none transition-all text-lg font-medium group-hover:shadow-md">
-                <div class="absolute left-5 top-1/2 -translate-y-1/2 text-gray-400">
-                    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" /></svg>
-                </div>
-                <button type="submit" class="absolute right-3 top-1/2 -translate-y-1/2 bg-indigo-600 text-white px-6 py-2.5 rounded-xl font-bold hover:bg-indigo-700 transition-all active:scale-95">
-                    Cari
-                </button>
-            </form>
-        </div>
     </div>
 
     @forelse($brands as $brand)
